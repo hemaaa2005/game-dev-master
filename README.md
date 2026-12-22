@@ -1,12 +1,12 @@
 # Game Dev Master
 
-**v2.2 · Codex skill · Unity C# · Web games · Blender**
+**v3.0 · Codex skill · Unity C# · Web games · Blender**
 
 [English](#english) · [العربية](#العربية) · [Install](#install) · [التثبيت](#التثبيت)
 
 ## English
 
-Game Dev Master gives Codex a project workflow, reusable game code and local checks. Use it to turn an idea into a playable prototype, investigate a bug, prepare a static model or measure a change. The core instructions and most guides are in Arabic. You can ask Codex to respond in English.
+Game Dev Master gives Codex a project workflow, reusable game code and local checks. Use it to turn an idea into a playable prototype, investigate a bug, prepare a static model or measure a change. The instructions, 24 technical guides, code and templates are in English. This README is bilingual. Ask Codex in your preferred language.
 
 **Try it first.** Download this repository using **Code → Download ZIP**, extract it and open `assets/web/index.html` in a desktop browser. In *Night Shift*, move with **WASD** or the arrow keys, hold **Space** to fire at the nearest enemy and survive each wave. **Enter** starts or retries, **Esc** pauses or resumes. No installation or package download is needed for the demo.
 
@@ -17,22 +17,22 @@ Choose **one** location. The Git commands below work in PowerShell, macOS Termin
 **For your user account** — make the skill available across projects.
 
 ```sh
-git clone https://github.com/coffin2005/game-dev-master.git "$HOME/.agents/skills/game-dev-master"
+git clone https://github.com/hemaaa2005/game-dev-master.git "$HOME/.agents/skills/game-dev-master"
 ```
 
 **For one project** — run this from the game project's root directory.
 
 ```sh
-git clone https://github.com/coffin2005/game-dev-master.git .agents/skills/game-dev-master
+git clone https://github.com/hemaaa2005/game-dev-master.git .agents/skills/game-dev-master
 ```
 
-**Without Git:** extract the ZIP and rename `game-dev-master-main` to `game-dev-master`. Copy that folder into your home directory's `.agents/skills/` or your project's `.agents/skills/`. Create missing folders. For a project tracked by Git, use this copy method if you want the skill files in the parent repository without a nested clone.
+**Without Git** — Extract the ZIP and rename `game-dev-master-main` to `game-dev-master`. Copy that folder into your home directory's `.agents/skills/` or your project's `.agents/skills/`. Create missing folders. For a project tracked by Git, use this copy method if you want the skill files in the parent repository without a nested clone.
 
-**Verify:** the path must end in `game-dev-master/SKILL.md` with no extra folder in between. Open your game project in Codex, type `$game-dev-master` and try the prompt below. If it does not appear, reopen Codex and check the path. See [official skill discovery and invocation](https://developers.openai.com/codex/skills/).
+**Verify the installation** — The path must end in `game-dev-master/SKILL.md` with no extra folder in between. Open your game project in Codex, type `$game-dev-master` and try the prompt below. If it does not appear, reopen Codex and check the path. See [official skill discovery and invocation](https://developers.openai.com/codex/skills/).
 
 > $game-dev-master Inspect this project without editing it. Identify the engine, entry point and available tests. Separate confirmed findings from anything that requires a device.
 
-**Update:** in a clean Git installation, open the skill folder and run `git pull --ff-only`. For a ZIP installation, back up local changes and replace the folder with a fresh copy. To disable local discovery, move the folder outside the skills directories. Keep evaluation data separate.
+**Update** — In a clean Git installation, open the skill folder and run `git pull --ff-only`. For a ZIP installation, back up local changes and replace the folder with a fresh copy. To disable local discovery, move the folder outside the skills directories. Keep evaluation data separate.
 
 ### What it does
 
@@ -44,6 +44,14 @@ git clone https://github.com/coffin2005/game-dev-master.git .agents/skills/game-
 | [Technical art](references/technical-art.md) | Check a static mesh, generate three levels of detail, export GLB and FBX, reimport them in Blender and render a comparison. Track [asset sources](references/asset-sources.md) and [licenses](templates/asset-license-tracker.md). |
 | [QA and performance](references/studio-v2.md) | Run sample tests, inspect project files, compare frame times and benchmark simulation without rendering. |
 | [Project evaluation](references/evaluation.md) | Record mistakes, retests, evidence, lessons and before/after metrics. Group recurring issues by key across projects. Review proposals before changing skill instructions. |
+
+### Find an answer in v3.0
+
+Start with the [reference index](references/index.md). Choose a symptom or engine, open one guide and run its verification command. Each guide states what the check covers, what still needs a device or editor, and when its sources were reviewed. The optional offline search uses English keywords. It returns up to three guides with matching terms.
+
+**Worked example** — An enemy walks through mud because the planner minimizes steps. On the [six-tile grid](references/navigation.md), the two-step path costs 10. A four-step detour costs 4. Run `node --test tests/navigation.test.mjs` to compare [JavaScript](assets/web/pathfinding.mjs) and [C#](assets/unity/GridSearch.cs) across 135 maps with an independent cost calculation. This verifies the grid rules. Check collider clearance and movement in the target scene separately.
+
+The [seven small examples](assets/web/labs.mjs) also cover time steps, input, collision, enemy decisions, key-and-door layouts, reloading and prediction. See [evaluation methods and results](references/evaluation.md) for the scope of the tests.
 
 ### Example requests
 
@@ -61,7 +69,7 @@ The supplied tests cover sample code. The C# checks run outside Unity, and the [
 
 ## العربية
 
-**Game Dev Master** مهارة تساعدك على تطوير الألعاب باستخدام Codex، من تجربة الفكرة إلى اختبار نسخة قابلة للعب. تجمع بين تعليمات عمل ومكتبة أكواد وأدوات فحص محلية. معظم المراجع بالعربية، ويمكنك طلب الشرح باللغة التي تفضّلها.
+**Game Dev Master** مهارة تساعدك على تطوير الألعاب باستخدام Codex، من تجربة الفكرة إلى اختبار نسخة قابلة للعب. تجمع بين تعليمات عمل ومكتبة أكواد وأدوات فحص محلية. كُتبت تعليمات المهارة ومراجعها التقنية الـ24 وأكوادها وقوالبها بالإنجليزية. هذا الدليل متوفر بالعربية والإنجليزية، ويمكنك مخاطبة Codex باللغة التي تفضّلها.
 
 **جرّب اللعبة أولًا.** اختر **Code → Download ZIP** في GitHub، وفك الضغط، ثم افتح `assets/web/index.html` في متصفح الكمبيوتر. في لعبة *Night Shift* تحاول النجاة من موجات الأعداء. اضغط **Enter** للبدء أو إعادة المحاولة، وتحرك بالأسهم أو **WASD**، واستمر بالضغط على **Space** لإطلاق النار على أقرب عدو. استخدم **Esc** للإيقاف المؤقت والاستئناف. لا تحتاج إلى تثبيت المهارة أو تنزيل مكتبات لتجربة اللعبة.
 
@@ -72,13 +80,13 @@ The supplied tests cover sample code. The C# checks run outside Unity, and the [
 **لكل مشاريعك على الجهاز** افتح الطرفية ونفّذ الأمر التالي.
 
 ```sh
-git clone https://github.com/coffin2005/game-dev-master.git "$HOME/.agents/skills/game-dev-master"
+git clone https://github.com/hemaaa2005/game-dev-master.git "$HOME/.agents/skills/game-dev-master"
 ```
 
 **لمشروع واحد فقط** افتح الطرفية من المجلد الرئيسي لمشروع اللعبة ثم نفّذ الأمر التالي.
 
 ```sh
-git clone https://github.com/coffin2005/game-dev-master.git .agents/skills/game-dev-master
+git clone https://github.com/hemaaa2005/game-dev-master.git .agents/skills/game-dev-master
 ```
 
 **بدون Git** نزّل ZIP وفك الضغط. غيّر اسم المجلد من `game-dev-master-main` إلى `game-dev-master` وانقله كاملًا إلى `.agents/skills/` داخل مجلد المستخدم أو داخل مجلد المشروع. أنشئ المجلدات الناقصة. إذا أردت تضمين ملفات المهارة داخل مستودع مشروعك دون إنشاء مستودع متداخل، استخدم طريقة النسخ هذه.
@@ -100,6 +108,14 @@ git clone https://github.com/coffin2005/game-dev-master.git .agents/skills/game-
 | [الاختبار والأداء](references/studio-v2.md) | فحص ملفات المشروع وتشغيل اختبارات الأمثلة وتحليل أزمنة الإطارات وقياس تكلفة المحاكاة بمعزل عن الرسم. |
 | [تقييم المهارة](references/evaluation.md) | توثيق الأخطاء والحلول وأدلة إعادة الاختبار والدروس ونتائج الأداء قبل التغيير وبعده. يجمع التقرير المشاكل المتكررة حسب مفتاح موحّد، وتبقى تغييرات التعليمات خاضعة للمراجعة. |
 
+### كيف تصل إلى المرجع المناسب في الإصدار 3.0؟
+
+ابدأ من [فهرس المراجع](references/index.md). اختر المشكلة التي يراها اللاعب أو المحرك المستخدم وافتح المرجع الأنسب. لكل مرجع أمر فحص يوضح ما يمكن إثباته وما يحتاج تجربة على الجهاز أو داخل المحرك، مع تاريخ مراجعة المصادر. يدعم البحث المحلي كلمات إنجليزية ويعرض حتى ثلاثة مراجع مع الكلمات التي طابقها. يمكنك وصف المشكلة بالعربية لـ Codex.
+
+**مثال عملي** — عدو يمرّ في الوحل لأن نظام التنقل يختار أقل عدد من الخطوات. في [خريطة من ست خانات](references/navigation.md) كلفة الطريق المباشر من خطوتين هي 10، وكلفة الالتفاف من أربع خطوات هي 4. شغّل `node --test tests/navigation.test.mjs` لمقارنة [JavaScript](assets/web/pathfinding.mjs) و[C#](assets/unity/GridSearch.cs) على 135 خريطة مع حساب مستقل للكلفة. يبقى التأكد من مرور جسم العدو بين العوائق داخل مشهد اللعبة.
+
+تغطي [سبعة أمثلة صغيرة](assets/web/labs.mjs) الزمن والإدخال والتصادم وقرارات الأعداء والأبواب والمفاتيح وإعادة التلقيم والتنبؤ بالحركة. راجع [طريقة التقييم ونتائجه](references/evaluation.md) لفهم حدود الاختبارات.
+
 ### أمثلة تطلبها من Codex
 
 - `$game-dev-master أعد إنتاج مشكلة إطلاق النار بعد إغلاق المتجر. اختبر تحرير زر الماوس وتبديل النافذة ثم نفّذ أصغر إصلاح ممكن.`
@@ -120,7 +136,9 @@ git clone https://github.com/coffin2005/game-dev-master.git .agents/skills/game-
 
 | Command | English | العربية |
 | --- | --- | --- |
-| `node scripts/studio.mjs test` | Run JavaScript and standalone C# checks | تشغيل اختبارات JavaScript وC# المستقلة |
+| `node scripts/route.mjs "weighted grid pathfinding"` | Find relevant guides offline using English keywords | البحث المحلي في المراجع بكلمات إنجليزية |
+| `node scripts/knowledge-check.mjs` | Audit guide structure, local links and search examples offline | فحص بنية المراجع والروابط المحلية وأمثلة البحث دون إنترنت |
+| `node scripts/studio.mjs test` | Run JavaScript, documentation and standalone C# checks | تشغيل فحوص التوثيق واختبارات JavaScript وC# المستقلة |
 | `node scripts/studio.mjs build assets/web` | Check HTML and direct local resources only | فحص صفحة اللعبة ومواردها المحلية المباشرة، دون إنشاء نسخة تنفيذية |
 | `node scripts/studio.mjs scan assets/web` | Inspect a folder. Substitute your project path. | فحص مجلد. استبدل المسار بمجلد مشروعك |
 | `node scripts/studio.mjs bench` | Measure simulation ticks for 10, 100 and 1,000 enemies | قياس زمن خطوة المحاكاة دون الرسم لثلاثة أعداد من الأعداء |
@@ -143,4 +161,4 @@ node scripts/evaluate.mjs record ../game-dev-master-evaluations ../game-dev-mast
 node scripts/evaluate.mjs report ../game-dev-master-evaluations
 ```
 
-[SKILL.md](SKILL.md) · [References / المراجع](references/) · [Templates / القوالب](templates/) · [Tests / الاختبارات](tests/)
+[SKILL.md](SKILL.md) · [References / المراجع](references/index.md) · [Templates / القوالب](templates/) · [Tests / الاختبارات](tests/)
