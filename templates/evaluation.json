@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "project": "",
+  "run": "",
+  "date": "",
+  "skill": "2.2",
+  "scope": "",
+  "issues": [
+    {"key":"","mistake":"","status":"open","fix":"","retest":"","evidence":""}
+  ],
+  "metrics": [
+    {"name":"","unit":"","context":"","before":null,"after":null,"direction":"lower","comparable":false,"evidence":""}
+  ],
+  "noMetrics":"",
+  "lessons":[""]
+}
