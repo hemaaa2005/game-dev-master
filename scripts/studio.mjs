@@ -93,7 +93,9 @@ try{
    out.rows.push({n,...stats(samples)})
   }
  }else if(mode==='test'){
-  for(const [exe,args] of [[process.execPath,['--test','scripts/logic.test.mjs','tests/web.test.mjs','tests/tools.test.mjs','tests/evaluation.test.mjs']],['pwsh',['-NoProfile','-File','tests/core.ps1']]]){
+  const suites=fs.readdirSync(path.join(base,'tests'))
+    .filter(name=>name.endsWith('.test.mjs')).sort().map(name=>'tests/'+name)
+  for(const [exe,args] of [[process.execPath,['--test','scripts/logic.test.mjs',...suites]],['pwsh',['-NoProfile','-File','tests/core.ps1']]]){
    const result=spawnSync(exe,args,{cwd:base,stdio:'inherit'})
    if(result.status!==0)errors.push(exe+' failed or unavailable')
   }
