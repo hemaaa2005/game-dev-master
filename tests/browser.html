@@ -1,0 +1,19 @@
+<!doctype html><meta charset=utf-8><body><canvas hidden width="1100" height="660"></canvas><button id="mute"></button><button id="start"></button><span id="hud"></span><h1>FAIL</h1>
+<script src="../assets/web/core.js"></script><script src="../assets/web/arena.js"></script>
+<script>window.requestAnimationFrame=()=>0</script>
+<script src="../assets/web/view.js"></script>
+<script>
+storage=undefined;audio=null;const press=code=>window.dispatchEvent(new KeyboardEvent('keydown',{code}))
+const check=ok=>{if(!ok)throw Error('check failed')}
+check(g.flow.state==='pause')
+toggle();press('KeyD');press('Space')
+g.events.on(()=>{})
+tick(1/60);draw()
+check(g.score===1&&g.p.x>0)
+const x=g.p.x
+window.dispatchEvent(new Event('blur'))
+tick(1/60);check(g.flow.state==='pause'&&g.p.x===x)
+toggle();for(let i=0;i<20;i++)tick(1/60)
+draw();check(g.score===1&&g.p.x===x&&canvas.dataset.state==='play')
+document.querySelector('h1').textContent='PASS: move / fire / blur / resume'
+</script>
