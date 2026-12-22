@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Dev Master"
+  short_description: "Build, test and profile Unity and web games"
+  default_prompt: "Use $game-dev-master to inspect my game, implement the requested change and report tested evidence."
