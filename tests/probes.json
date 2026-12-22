@@ -1,0 +1,14 @@
+[
+  ["The tank turns twice as fast on a 144 Hz monitor as on a 60 Hz one. How can I make movement consistent?","simulation"],
+  ["When a guard sees me it flickers between chasing me and hiding. I want it to commit for a moment.","decision-ai"],
+  ["The next room is sometimes locked from the inside. Can we catch impossible layouts before a run starts?","level-generation"],
+  ["We downloaded a rock pack for a commercial game. How do I know who to credit?","asset-sources"],
+  ["On other people's screens my character snaps backwards whenever the connection gets slow.","multiplayer"],
+  ["Our WebGL scene runs out of memory after opening the same level a dozen times. Which resources do I need to free?","web-game-architecture"],
+  ["The walk cycle looks fine in place but the feet skate along the floor as the character moves.","animation-audio"],
+  ["Several testers can't reproduce a crash I saw once. What exactly do I ask them to write down?","testing-playtest"],
+  ["Metal parts look much darker in the game than in the modeling tool. Where do I start?","rendering"],
+  ["Players are losing their best score when a browser tab closes. How can we keep it reliably?","systems"],
+  ["Steam users are reporting a broken update. What should I check before shipping the previous version?","release"],
+  ["When I dismiss the inventory with the mouse I also attack. How do I stop one click doing both?","game-ui-ux"]
+]

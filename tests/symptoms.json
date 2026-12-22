@@ -1,0 +1,50 @@
+[
+  [
+    "My Unity game stutters every time a new wave spawns. How do I track down what's causing it?",
+    "performance"
+  ],
+  [
+    "Jumping feels unresponsive if I press space a split second before landing. Can we fix that?",
+    "game-ui-ux"
+  ],
+  [
+    "My enemies keep getting stuck on door frames even though the NavMesh looks fine. Any ideas?",
+    "navigation"
+  ],
+  [
+    "Why does my sword come into Unity sideways when it looks right in Blender?",
+    "blender-pipeline"
+  ],
+  [
+    "In our co-op game, the host sees doors open but everyone else sees them closed. What am I missing?",
+    "multiplayer"
+  ],
+  [
+    "How can I add new items to my inventory system without breaking people's old saves?",
+    "systems"
+  ],
+  [
+    "My puzzles rely on red and green lights. How can I make them work for colorblind players too?",
+    "game-ui-ux"
+  ],
+  [
+    "Playtesters keep walking past the first exit. How can I guide them there without adding an arrow?",
+    "level-generation"
+  ],
+  [
+    "Fast bullets sometimes go straight through thin walls in Unity. How do I stop that?",
+    "simulation"
+  ],
+  [
+    "My browser game's HUD gets cut off on phones in landscape. Can you help me make it fit?",
+    "game-ui-ux"
+  ],
+  [
+    "The music in my web game only starts after I click somewhere. How should I handle that?",
+    "animation-audio"
+  ],
+  [
+    "Players found a way to farm the tutorial for coins. Should I cap the rewards or change how the shop works?",
+    "combat-economy"
+  ]
+]
