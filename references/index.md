@@ -1,0 +1,48 @@
+# Task index
+
+Start from the problem the player or developer needs to solve. Pick one primary guide. Add a second for an adapter and a third for verification only when useful. Follow the file paths from the skill root. Read the linked code before editing a project.
+
+This table also powers `node scripts/route.mjs "your technical keywords"`. The offline matcher expects English. It combines title and keyword matches with BM25 scores over the local guide text. The script reads guides locally and prints short suggestions. Scores rank results for that query only. They are not confidence percentages. Translate a non-English request into a few English technical terms internally while keeping the answer in the user's language. A match is a suggestion. If the best match does not explain the symptom, restate it as the underlying system and operation and retry once. If still uncertain, choose the row manually. Runtime behavior depends on the project.
+
+| Primary guide | Useful terms |
+| --- | --- |
+| [Production, discovery and decision records](game-dev-playbook.md) | project audit, production, prototype, backlog, vertical slice, scope, planning, risk, recovery, milestones, decisions, sprint, roadmap, design document, technical debt |
+| [State ownership, events and data layout](architecture.md) | state machine, architecture, event, event bus, subscription, signal, duplicate, twice, observer, ownership, injection, clean code, pool, object pooling, ECS, jobs, data oriented, SOLID, refactor, leaked callback, duplicate event, double reward, duplicate listener, scene unload, mutation |
+| [Unity C# integration and engine tests](unity-architecture.md) | Unity, C#, Editor, assembly, prefab, inspector, missing, scene reload, play mode, playmode, editmode, fixedupdate, PlayerInput, MonoBehaviour, GameObject, NUnit, ScriptableObject, Rigidbody |
+| [Canvas, TypeScript, Three.js and browser lifecycle](web-game-architecture.md) | web, browser, Canvas, Three.js, typescript, javascript, render loop, context lost, WebGL, resize, disposal, requestAnimationFrame, DPR, pointer drift, tab |
+| [Time, transforms and continuous collision](simulation.md) | physics, math, integration, time step, timestep, clock, long frames, catch up, spiral, accumulator, interpolation, collision, spatial hash, sweep, projectile, ballistics, quaternion, matrix, transform, bullet, tunnel, tunneling, thin wall, passes through, straight through, overlap, gravity, rigid collision, numerical stability, fast moving |
+| [Pathfinding on grids, navmeshes and flow fields](navigation.md) | pathfinding, path, grid, weighted, tile, shortest, cheapest, mud, A*, Dijkstra, BFS, obstacle, NavMesh, flow field, waypoints, routing, stuck, door frame, clearance, corridor width, radius, agent, blocked, unreachable, detour, route cost, chasing |
+| [Enemy choices, planning and crowd steering](decision-ai.md) | AI, enemy, NPC, utility, planning, GOAP, FSM, state machine, behavior tree, ability, boss, steering, crowd, switch, decision, perception, chase |
+| [Level blockout, procedural generation and reachability](level-generation.md) | level, graybox, blockout, procedural, generation, seed, key, keys, door, dungeon, reachable, reachability, softlock, layout, streaming, map generator, exit, wayfinding, landmark, signpost, checkpoint, puzzle layout, corridor, route visibility, entrances, exploration, navigation cue |
+| [Game loops, onboarding and player evidence](game-design.md) | game design, player psychology, mechanics, onboarding, flow, progression, difficulty, agency, motivation, player research, core loop, engagement, tutorial, novice, game loop, experience, challenge, cheap death, playtester, learning curve, pacing, challenge curve, fun, unfair |
+| [Damage, reloads, progression and economy](combat-economy.md) | weapon, hit points, shots, damage, ammo, ammunition, balancing, currency, loot, reward, economy, upgrade, progression, combat, reload time, drops, time to kill, price, coins, farming, farm, rewards, grind, credits, balance, money, exploit, trade, damage per second, cooldown |
+| [HUD, input ownership and game feel](game-ui-ux.md) | interface, UI, UX, menu, shop, focus, tab blur, held button, fire, firing, charging, input buffering, pause, HUD, accessibility, RTL, hitstop, shake, game feel, controller, jump, jumping, before landing, unresponsive, pressed, input lag, coyote time, press, colorblind, colourblind, contrast, redundant cues, hidden HUD, unreadable, phone, landscape, touch, text size, stuck key, double click, gamepad |
+| [Animation, retargeting, IK and audio events](animation-audio.md) | animation, skeleton, humanoid, rig, skinning, retargeting, IK, inverse kinematics, foot, sliding, root motion, mixer, audio, voice, sound, clip, music, autoplay, silent, sound effect, click to play, playback, unlock sound, mute, SFX, footsteps, spatial sound |
+| [Asset discovery, provenance and budgets](asset-sources.md) | asset discovery, source, license, licensing, attribution, copyright, CC0, CC BY, downloaded, models, Kenney, Poly Haven, Sketchfab, asset store, reuse, provenance |
+| [Blender inspection and selected-object export](blender-pipeline.md) | Blender, FBX, GLB, glTF, selected, mesh export, pivot, normals, orientation, bpy, UV, transforms, rotation, sideways, axes, inverted, backwards, upside down, missing UV, wrong scale, flipped |
+| [Static LOD production and visual review](technical-art.md) | technical art, LOD, LODGroup, decimation, decimate, model, triangle budget, Blender, simplification, clipping, silhouette, round trip, preview, import check |
+| [Materials, lighting and GPU diagnosis](rendering.md) | graphics, PBR, shader, material, texture, color, lighting, roughness, banding, shadows, sRGB, compression, GPU, instancing, batching, draw calls |
+| [Versioned data, persistence and telemetry](systems.md) | data, storage, persistence, schema, migrate, migration, corrupted, save, load, inventory, profile, telemetry, analytics, configuration, IndexedDB, saves, old save, migrate data, file recovery, data loss, progress, store, items, savegame |
+| [Authoritative simulation, prediction and reconciliation](multiplayer.md) | multiplayer, network, matchmaking, server, lag, prediction, reconciliation, reconcile, snapshots, delayed, interpolation, reconnect, replication, authority, lobby, security, co-op, coop, host, desync, remote clients, internet, online, packet, prediction error, sync, latency, peers, duplicate messages, ping, connected |
+| [Frame pacing, profiling and optimization decisions](performance.md) | performance, profiler, frame time, pacing, p95, p99, FPS, memory, allocation, garbage collection, optimize, stutter, CPU, GPU, spike, benchmark, hitch, jitter, freeze, slow, bottleneck, frame drop, lag spike, spawn waves, GC, heat, slowdown |
+| [Deterministic tests, playtesting and visual regression](testing-playtest.md) | QA, bug, regression, screenshot, visual regression, visual comparison, reproduction, playtest, property testing, unit tests, integration tests, coverage, flaky, stress test, test plan |
+| [Tool commands, dependencies and reusable modules](studio-v2.md) | tool commands, command, studio, scripts, scanner, dependency, versions, lockfile, checks, package, CLI, examples, libraries |
+| [Editor connections, tool discovery and recovery](mcp-integration.md) | MCP, tool discovery, timed out, timeout, connection, editor tool, connector, plugin, permissions, bridge, server tools |
+| [Project history, evidence and skill evaluation](evaluation.md) | evaluation, lessons, repeated failures, project history, recurrence, cross project, evidence, skill evaluation, improvement, agent benchmark, after action, retest |
+| [Release candidates, build evidence and rollback](release.md) | CI, CD, deployment, delivery, release candidate, publishing, rollback, build, pipeline, artifacts, shipping, version control, release, distribution |
+
+## Cross-cutting examples
+
+- A shop click fires a weapon → input ownership, the engine adapter, then a regression with press, hold, blur and release.
+- A boss looks stuck → inspect its chosen intent, path validity and final animation displacement in that order.
+- A crowded scene misses the frame budget → profile first. Choose AI scheduling, spatial indexing or rendering based on the measured bottleneck.
+- A model loses a painted line after export → compare the original and simplified silhouettes before changing shader parameters.
+- A reported improvement → check whether the traces share a device, scene, build settings and units, then record the evidence.
+
+## Search scope
+
+Each result lists terms from the title, filename or index in `matches` and terms from the guide in `bodyMatches`. The local scorer uses k1 = 1.2, b = 0.75 and a positive inverse document frequency term. It ignores source lists, fenced examples and verification sections. No embeddings, external service or API key are needed. See the [validation snapshot](evaluation.md#validation-snapshot) for measured misses.
+
+## Reading evidence
+
+Each subject guide names its source review date and the relevant edition where available. Paper links, author tutorials, official manuals and further-reading catalogs have different evidentiary weight. A catalog identifies a work and does not verify its examples. Tutorials and worked scenarios are starting points. Unit tests exercise specific code paths. Recheck the installed engine and package versions before applying a version-specific command. The offline checker validates link structure and the presence of source notes, never remote page availability or correctness.
