@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+*.eval.json
+evaluations/
+outputs/
+work/
+.env
+.env.*
+*.blend1
+.DS_Store
